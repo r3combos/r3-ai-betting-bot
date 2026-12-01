@@ -3,7 +3,7 @@ name: R3 AI Betting Bot
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+      - cron: "*/30 * * * *"
   workflow_dispatch:
 
 jobs:
