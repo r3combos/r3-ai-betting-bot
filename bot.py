@@ -170,7 +170,7 @@ def send_discord(message):
     request = urllib.request.Request(
         WEBHOOK,
         data=data,
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json", "User-Agent": "R3AI/1.0"},
         method="POST"
     )
 
